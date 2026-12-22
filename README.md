@@ -1,5 +1,7 @@
 # Kristiansand Kommune - Helse og Mestring AI Okonomiradgiver (MVP)
 
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Kristiansand kommune. Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/).
+
 En agentisk AI-beslutningsstottemodell for virksomhetsstyring og okonomioppfolging i Helse og Mestring i Kristiansand kommune. Systemet kombinerer eksakte SQL-sporringer mot ERP-transaksjoner, RAG-oppslag i kommunale styringsdokumenter og tertialrapporter, nettsok via Serper.dev API, maanedlig avviksanalyse med RAG-trafikklys, Financial Times Visual Vocabulary, prediktiv aarsprognose (EOY), preskriptive balansetiltak (§ 14-5), lonnsbudsjettering, 6-nivas interaktiv drill-down, automatisk sjekk av omdisponeringsfullmakter (Kommunedirektor vs. Bystyret/Formannskapet), rollestyring (RBAC) og uforanderlig audit-logg jf. arkivlova.
 
 ---
